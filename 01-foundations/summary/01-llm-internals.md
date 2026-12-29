@@ -18,3 +18,6 @@
     - T5 是 Google 在 2019 年發表的 encoder-decoder 模型 Text-to-Text Transfer Transformer。
     - DeepSeek v4.1-Flash (causal encoder-decoder) 則是用在模型內的一部份，好處是縮小 KV cache，節省長文記憶體。
 
+## 模型需要多少 GPU ?
+模型的參數量 x 每個參數的 bytes (FP16、FP8) 可以粗估需要幾張 GPU 才跑得起來。
+比如 8B 模型 (80億個參數)、FP16，載入空間約佔 16 GB，一張 RTX 4090 (24 GB) 裝得下。
